@@ -1,0 +1,17 @@
+[
+    {
+    "date": "2026-01-02",
+    "product": "sheets",
+    "quantity": 13
+    },
+    {
+    "date": "2026-01-02",
+    "product": "pencils",
+    "quantity": 25
+    },
+    {
+    "date": "2026-01-05",
+    "product": "sheets",
+    "quantity": 16
+    }
+]
